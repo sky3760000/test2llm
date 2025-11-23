@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pymysql
+python-dotenv
+requests
+langchain
+langchain-ollama
+langchain-postgres
+langchain-core
+pgvector
+pydantic
